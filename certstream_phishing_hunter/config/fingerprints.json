@@ -1,0 +1,50 @@
+{
+  "tlds": [
+    "click",
+    "top",
+    "xyz",
+    "icu",
+    "online",
+    "site",
+    "live",
+    "store",
+    "shop",
+    "link",
+    "vip",
+    "cam",
+    "digital",
+    "help",
+    "pro",
+    "sbs"
+  ],
+  "keywords": [
+    "secure-login",
+    "account-verify",
+    "webmail-login",
+    "customer-portal"
+  ],
+  "paths": [
+    "/",
+    "/login",
+    "/signin",
+    "/account",
+    "/secure",
+    "/portal"
+  ],
+  "title_markers": [
+    "account verification",
+    "secure customer portal",
+    "webmail login"
+  ],
+  "body_markers": [
+    "password",
+    "sign in",
+    "verify your account",
+    "session expired"
+  ],
+  "certificate_terms": [
+    "secure-login",
+    "account-verify",
+    "customer-portal"
+  ]
+}
